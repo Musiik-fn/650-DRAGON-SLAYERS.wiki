@@ -408,7 +408,7 @@ Below are the distributions of the features with the lowest p-values.
 ![EDA6](https://github.com/Musiik-fn/650-DRAGON-SLAYERS/blob/main/REPORT/Report%20Figures/EDA%20Visuals/ANIONGAP_MIN.png)
 ![EDA7](https://github.com/Musiik-fn/650-DRAGON-SLAYERS/blob/main/REPORT/Report%20Figures/EDA%20Visuals/LACTATE_MIN.png)
 
-All histograms and box plots can be found in `FILES > Code > [650EDA.ipynb](https://github.com/Musiik-fn/650-DRAGON-SLAYERS/blob/main/FILES/Code/650EDA.ipynb)`
+All histograms and box plots can be found in `FILES > Code > ` [650EDA.ipynb](https://github.com/Musiik-fn/650-DRAGON-SLAYERS/blob/main/FILES/Code/650EDA.ipynb
 
 For the categorical features, a chi-squared test was applied and the following results were given: 
 | Variable  | Chi-squared Statistic     | P-value                | Degrees of Freedom |
