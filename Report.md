@@ -6,6 +6,8 @@ California State University, Northridge
 
 December 4, 2024
 
+[Markdown Report](https://github.com/Musiik-fn/650-DRAGON-SLAYERS/blob/main/REPORT/650Report.md)
+
 ---
 
 Table of Contents:
