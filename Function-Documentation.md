@@ -1,3 +1,5 @@
+This page is the documentation page for the custom functions defined in the [dragonFunctions.py](https://github.com/Musiik-fn/650-DRAGON-SLAYERS/blob/main/FILES/Code/dragonFunctions.py) file.
+
 ## `mean_confidence_interval`
 
 Calculate the mean and confidence interval for a list of numbers.
