@@ -361,7 +361,7 @@ This section includes the exploratory data analysis
 
 After all filtering, our final cohort contains 1274 patients who died within 30 days and 3281 patients who survived within 30 days. 
 
-![Patient Cohort Image](Report%20Figures/Patient%20Selection%20Figure.png)
+![Patient Cohort Image](https://github.com/Musiik-fn/650-DRAGON-SLAYERS/blob/main/REPORT/Report%20Figures/Patient%20Selection%20Figure.png)
 
 ### Feature Statistics
 
