@@ -99,7 +99,7 @@ We first extracted the given admission and patient data of all patients who were
 
 ![Patient Cohort Image](https://github.com/Musiik-fn/650-DRAGON-SLAYERS/blob/main/REPORT/Report%20Figures/Data%20Preprocessing%20Figure(1).png)
 
-All SQL statements used can be found in the file `Data_Extraction.sql`. The related Python code can be found in the file `650DataExtract.ipynb`.
+All SQL statements used can be found in the file [Data_Extraction.sql](https://github.com/Musiik-fn/650-DRAGON-SLAYERS/blob/main/FILES/Code/Data_Extraction.sql). The related Python code can be found in the file [650DataExtract.ipynb](https://github.com/Musiik-fn/650-DRAGON-SLAYERS/blob/main/FILES/Code/650DataExtract.ipynb).
 
 ### Patient Selection Criteria and Query
 
