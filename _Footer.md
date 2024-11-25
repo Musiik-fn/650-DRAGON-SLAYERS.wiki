@@ -1,1 +1,0 @@
-[CSUN LOGO](https://www.csun.edu/ua/2017logos/csunalone.png)
