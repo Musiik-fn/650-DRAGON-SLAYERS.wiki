@@ -421,7 +421,7 @@ The chi-squared analysis reveals that ethnicity and admission type are is signif
 
 
 ## Model Results
-The data was standardized using `StandardScaler()`. The coefficient/feature importance values for each model are saved in the `Data` folder. The code related to model development can be found in the file `650Models.ipynb`. This notebook utilizes many custom functions defined in the library file `dragonFunctions.py`.
+The data was standardized using `StandardScaler()`. The coefficient/feature importance values for each model are saved in the `Data` folder. The code related to model development can be found in the file [650Models.ipynb](https://github.com/Musiik-fn/650-DRAGON-SLAYERS/blob/main/FILES/Code/650Models.ipynb). This notebook utilizes many custom functions defined in the library file `dragonFunctions.py`.
 
 ### Logistic Regression
 
