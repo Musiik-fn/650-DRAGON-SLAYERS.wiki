@@ -1,5 +1,3 @@
-# Function Documentation
-
 ## `mean_confidence_interval`
 
 Calculate the mean and confidence interval for a list of numbers.
