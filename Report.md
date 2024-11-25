@@ -400,13 +400,15 @@ Below is a table of the numerical baseline characteristics, vital signs, laborat
 
 Below are the distributions of the features with the lowest p-values.
 
-![EDA](Report%20Figures/EDA%20Visuals/AGE.png)
-![EDA](Report%20Figures/EDA%20Visuals/ANIONGAP_MIN.png)
-![EDA](Report%20Figures/EDA%20Visuals/LACTATE_MIN.png)
-![EDA](Report%20Figures/EDA%20Visuals/LOS.png)
-![EDA](Report%20Figures/EDA%20Visuals/O2SAT.png)
-![EDA](Report%20Figures/EDA%20Visuals/POTASSIUM_MIN.png)
-![EDA](Report%20Figures/EDA%20Visuals/SODIUM_MIN.png)
+![EDA1](https://github.com/Musiik-fn/650-DRAGON-SLAYERS/blob/main/REPORT/Report%20Figures/EDA%20Visuals/LOS.png)
+![EDA2](https://github.com/Musiik-fn/650-DRAGON-SLAYERS/blob/main/REPORT/Report%20Figures/EDA%20Visuals/O2SAT.png)
+
+
+
+
+
+
+
 
 All histograms and box plots can be found in `FILES > Code > 650EDA.ipynb`
 
